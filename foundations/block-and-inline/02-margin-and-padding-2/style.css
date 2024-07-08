@@ -17,6 +17,10 @@ body {
   background: dodgerblue;
 }
 
+.title {
+  font-size: 16px;
+}
+
 button {
   background: white;
   border: 1px solid #eee;
