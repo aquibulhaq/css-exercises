@@ -27,6 +27,21 @@ ul.dropdown-menu li:hover {
 
 .visible {
   display: block;
+
+  transform-origin: top;
+  animation: open-dropdown-menu 0.4s ease-in-out;
 }
 
+@keyframes open-dropdown-menu {
+  0% {
+    transform: scaleY(0);
+  }
 
+  80% {
+    transform: scaleY(1.1);
+  }
+
+  100% {
+    transform: scaleY(1);
+  }
+}
