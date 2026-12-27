@@ -3,6 +3,10 @@
   margin: 0;
 }
 
+:root {
+  --duration: 0.3s;
+}
+
 body {
   overflow: hidden;
 }
@@ -35,10 +39,14 @@ button {
   top: 50%;
   left: 50%;
   transform-origin: center;
-  transform: translate(-50%, -50%);
   pointer-events: none;
   opacity: 0%;
   text-align: center;
+
+  transform: translate(-50%, -150vh);
+  transition-property: transform, opacity;
+  transition-duration: var(--duration, 0.3s);
+  transition-timing-function: ease-in;
 }
 
 .popup-modal p {
@@ -51,11 +59,16 @@ button {
   inset: 0;
   background: #000;
   opacity: 0%;
+
+  transition: opacity var(--duration, 0.3s);
 }
 
 .popup-modal.show {
   opacity: 100%;
   pointer-events: all;
+
+  transform: translate(-50%, -50%);
+  transition-timing-function: ease-out;
 }
 
 .backdrop.show {
